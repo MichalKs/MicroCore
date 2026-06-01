@@ -1,0 +1,14 @@
+{
+  "name": "MicroCore",
+  "version": "0.1.0",
+  "description": "Cross-platform embedded framework",
+  "keywords": [
+    "embedded",
+    "stm32",
+    "esp32",
+    "nrf",
+    "avr"
+  ],
+  "frameworks": "*",
+  "platforms": "*"
+}
